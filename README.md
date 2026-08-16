@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Divya Teja
 
-<!--
-**teja-space/teja-space** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate Frontend Developer and Python Full Stack enthusiast 🚀
 
-Here are some ideas to get you started:
+I am a B.Tech graduate interested in web development, Python, Django, and building responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Portfolio
+
+🔗 Live Website: https://teja-space.github.io/Portfolio/
+
+## 🤝 Connect with me
+
+💼 LinkedIn: www.linkedin.com/in/divya-teja-373303209
+
+🐙 GitHub: https://github.com/teja-space
+
+📸 Instagram: @teja_5665
+
+## 🛠️ Languages and Tools
+
+🌐 HTML5  
+🎨 CSS3  
+📜 JavaScript  
+🐍 Python  
+🟢 Django  
+⚛️ React  
+🅱️ Bootstrap  
+🗄️ SQL  
+⚙️ Git & GitHub  
+💻 VS Code  
+☁️ AWS
+
+## 📜 Certifications
+
+🏅 PCAP – Python Programming  
+🏅 AWS Academy Cloud Virtual Internship  
+🏅 Palo Alto Networks Cybersecurity Internship  
+🏅 Python Full Stack Training
