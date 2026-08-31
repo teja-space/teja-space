@@ -14,7 +14,7 @@ I am a B.Tech graduate interested in web development, Python, Django, and buildi
 
 🐙 GitHub: https://github.com/teja-space
 
-📸 Instagram: @teja_5665
+📸 Instagram: @tejaaaaa.7
 
 ## 🛠️ Languages and Tools
 
